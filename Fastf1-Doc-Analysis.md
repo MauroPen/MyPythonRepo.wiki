@@ -14,7 +14,7 @@ Returns an _Event_ object for a specific round. It summarizes the main informati
 * `EventName`
 * `EventFormat` (_conventional_ or _sprint_)
 * `Session1`
-...
+* ...
 * `SessionN`
 
 **Example**: fastf1.get_event(2022, 21)
