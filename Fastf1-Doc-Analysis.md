@@ -4,7 +4,7 @@ In this document, an analysis of the main data available in the fastf1 module is
 # get_event_schedule
 Returns an _EventSchedule_ object for a specific championship. Every round is characterized by a `RoundNumber` which can be used to retrieve specific _Sessions_.
 
-**Example**: fastf1.get_event_schedule(2022, include_testing=True)
+**Example**: fastf1.get_event_schedule(2023, include_testing=True)
 
 # get_events_remaining
 Returns an _EventSchedule_ object for the remaining calendar of a specific championship. If no arguments are passed the current DateTime is considered for computation.
@@ -42,7 +42,7 @@ Returns an _Event_ object for a specific round of tests. It summarizes the main 
 # get_session
 Returns a _Session_ object for a specific round. The following arguments must be passed to identify a session:
 * `Year` --> [int]
-* `RoundNumber` --> [int] (see `get_event_schedule` OR `get_event`)
+* `RoundNumber` --> [int] (see _get_event_schedule_ OR _get_event_)
 * `Identifier` --> [int] OR [string] (see https://docs.fastf1.dev/events.html#sessionidentifier)
 
 **Remember to call the load() method to access all the available data about a session.**
@@ -52,8 +52,8 @@ Returns a _Session_ object for a specific round. The following arguments must be
 # get_testing_session
 Returns a _Session_ object for a specific round of tests. The following arguments must be passed to identify a session:
 * `Year` --> [int]
-* `TestNumber` --> [int] (see `RoundNumber`in `get_testing_event`)
-* `SessionNumber` --> [int] (see `get_testing_event`)
+* `TestNumber` --> [int] (see `RoundNumber`in _get_testing_event_)
+* `SessionNumber` --> [int] (see _get_testing_event_)
 
 **Remember to call the load() method to access all the available data about a session.**
 
